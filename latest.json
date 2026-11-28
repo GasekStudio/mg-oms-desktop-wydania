@@ -1,7 +1,10 @@
 {
- "wersja": "0.9.5",
+ "wersja": "0.9.6",
  "data": "2026-11-28",
  "zmiany": [
+  "Zamówienia w menu jak tablica MG Zamówień: grupy i wszystkie stany z liczbami.",
+  "Pakowanie: stan po spakowaniu ze sklepu, filtr dostawy, termin wyślij do, zwroty częściowe, nieopłacone.",
+  "Nazwa sklepu w pasie pod paskiem; szczegóły zamówienia z przesyłkami i ramką Allegro.",
   "Asystent pakowania: kolejka do spakowania, skan każdego produktu z dźwiękiem przy błędzie, liczba sztuk przed skanem, Zakończ pakowanie ze stanem i opisem emaili, karty z kodami.",
   "Nowy ekran logowania z powitaniem i wyborem sklepu, prostszy ekran łączenia, większe logo.",
   "Podgląd jako w samouczku (także profil E-commerce); Spakowane łącznie w Mojej pracy.",
