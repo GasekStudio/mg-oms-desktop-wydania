@@ -1,11 +1,11 @@
 {
- "wersja": "0.9.8",
- "data": "2026-12-04",
+ "wersja": "0.9.9",
+ "data": "2026-12-05",
  "zmiany": [
-  "Lista zamówień z miniaturami produktów, ikonkami i terminami wysyłki",
-  "Dane do faktury i odbiór w punkcie (kod paczkomatu) w zamówieniu i w pakowaniu",
-  "Druk etykiety przesyłki i listy do paczki na drukarce stanowiska",
-  "Niższy pas z nazwą sklepu, kliknięcie otwiera sklep",
-  "Jaśniejsze komunikaty przy logowaniu kartą i przy szukaniu"
+  "Moje wyniki: paczki, wykres 7 dni, tempo i Twoje osiągnięcia",
+  "Wyniki zespołu dla kierownika i administratora, bez kwot i rankingu",
+  "Dziennik pracy z filtrami",
+  "Menu z Twoją rolą i imieniem na górze",
+  "Po wyszukaniu tekst zaznaczony: następny skan go zastępuje"
  ]
 }
