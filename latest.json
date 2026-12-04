@@ -1,12 +1,11 @@
 {
- "wersja": "0.9.7",
- "data": "2026-11-29",
+ "wersja": "0.9.8",
+ "data": "2026-12-04",
  "zmiany": [
-  "Szczegóły zamówienia z dużymi blokami: telefon klienta, wysyłka, termin i płatność",
-  "Plakietka źródła zamówienia: Allegro, Empik, sklep",
-  "„Pakuj to zamówienie” w szczegółach zamówienia",
-  "Pakowanie: duże bloki w Trybie stanowiska, telefon z Kopiuj, ×N, powiększenie zdjęcia, potwierdzenie uwagi kupującego, Spakowane dziś",
-  "Ostrzeżenie, gdy ktoś zmieni zamówienie w sklepie w trakcie pakowania",
-  "„Sprawdź połączenie” w Ustawieniach → Sklepy"
+  "Lista zamówień z miniaturami produktów, ikonkami i terminami wysyłki",
+  "Dane do faktury i odbiór w punkcie (kod paczkomatu) w zamówieniu i w pakowaniu",
+  "Druk etykiety przesyłki i listy do paczki na drukarce stanowiska",
+  "Niższy pas z nazwą sklepu, kliknięcie otwiera sklep",
+  "Jaśniejsze komunikaty przy logowaniu kartą i przy szukaniu"
  ]
 }
