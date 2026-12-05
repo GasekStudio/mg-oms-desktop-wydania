@@ -1,7 +1,10 @@
 {
- "wersja": "0.9.11",
+ "wersja": "0.9.12",
  "data": "2026-12-05",
  "zmiany": [
+  "Dźwięk naprawdę dochodzi do głośników: lektor, samouczek i sygnały przy skanowaniu.",
+  "Ustawienia → Urządzenia: mikrofon, kamera, USB i Bluetooth na przyszłe funkcje; każde możesz wyłączyć.",
+  "Ta jedna aktualizacja wymaga instalacji w Oprogramowaniu albo poleceniem: flatpak update pl.mgoms.desktop (aplikacja dostaje nowe zgody systemu).",
   "Poprawka: lektor i samouczek naprawdę mówią (w 0.9.10 nagrania nie grały, a Próba pokazywała „Brak nagrania”).",
   "Lektor MG OMS: krótkie komunikaty głosowe o nowych zamówieniach, zwrotach, błędach Allegro, pakowaniu, druku i połączeniu ze sklepem; każdy z trzema wariantami, do wyłączenia w Ustawieniach → Dźwięki i lektor.",
   "Pełny samouczek z lektorem dla Magazyniera, Kierownika, E-commerce i Administratora, krok po kroku na przykładowym sklepie.",
