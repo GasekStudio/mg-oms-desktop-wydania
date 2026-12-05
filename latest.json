@@ -1,7 +1,10 @@
 {
- "wersja": "0.9.9",
+ "wersja": "0.9.10",
  "data": "2026-12-05",
  "zmiany": [
+  "Lektor MG OMS: krótkie komunikaty głosowe o nowych zamówieniach, zwrotach, błędach Allegro, pakowaniu, druku i połączeniu ze sklepem; każdy z trzema wariantami, do wyłączenia w Ustawieniach → Dźwięki i lektor.",
+  "Pełny samouczek z lektorem dla Magazyniera, Kierownika, E-commerce i Administratora, krok po kroku na przykładowym sklepie.",
+  "Dymek samouczka nie zasłania już tego, co pokazuje.",
   "Moje wyniki: paczki, wykres 7 dni, tempo i Twoje osiągnięcia",
   "Wyniki zespołu dla kierownika i administratora, bez kwot i rankingu",
   "Dziennik pracy z filtrami",
