@@ -1,18 +1,12 @@
 {
- "wersja": "0.9.12",
- "data": "2026-12-05",
+ "wersja": "0.9.13",
+ "data": "2026-12-13",
  "zmiany": [
-  "Dźwięk naprawdę dochodzi do głośników: lektor, samouczek i sygnały przy skanowaniu.",
-  "Ustawienia → Urządzenia: mikrofon, kamera, USB i Bluetooth na przyszłe funkcje; każde możesz wyłączyć.",
-  "Ta jedna aktualizacja wymaga instalacji w Oprogramowaniu albo poleceniem: flatpak update pl.mgoms.desktop (aplikacja dostaje nowe zgody systemu).",
-  "Poprawka: lektor i samouczek naprawdę mówią (w 0.9.10 nagrania nie grały, a Próba pokazywała „Brak nagrania”).",
-  "Lektor MG OMS: krótkie komunikaty głosowe o nowych zamówieniach, zwrotach, błędach Allegro, pakowaniu, druku i połączeniu ze sklepem; każdy z trzema wariantami, do wyłączenia w Ustawieniach → Dźwięki i lektor.",
-  "Pełny samouczek z lektorem dla Magazyniera, Kierownika, E-commerce i Administratora, krok po kroku na przykładowym sklepie.",
-  "Dymek samouczka nie zasłania już tego, co pokazuje.",
-  "Moje wyniki: paczki, wykres 7 dni, tempo i Twoje osiągnięcia",
-  "Wyniki zespołu dla kierownika i administratora, bez kwot i rankingu",
-  "Dziennik pracy z filtrami",
-  "Menu z Twoją rolą i imieniem na górze",
-  "Po wyszukaniu tekst zaznaczony: następny skan go zastępuje"
+  "Zamówienia: wszystkie filtry w jednym pasku, a na szerokim ekranie podgląd zamówienia obok listy.",
+  "Kanał sprzedaży z nazwą konta, jednakowo w całej rodzinie MG.",
+  "Pakowanie: telefon, wysyłka, termin i płatność w jednym pasku; pod „Zakończ pakowanie” widać, na co czeka.",
+  "Tryb stanowiska: duży kafel „Teraz pakuj” ze zdjęciem, półką i licznikiem sztuk.",
+  "Nowy PIN do karty pracownika ma 6 cyfr; wcześniejszy krótszy PIN dalej loguje.",
+  "Szybszy start i równe słupki na wykresie „Ostatnie 7 dni”."
  ]
 }
