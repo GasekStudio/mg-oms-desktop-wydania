@@ -1,12 +1,8 @@
 {
- "wersja": "0.9.13",
- "data": "2026-12-13",
+ "wersja": "0.9.14",
+ "data": "2026-12-18",
  "zmiany": [
-  "Zamówienia: wszystkie filtry w jednym pasku, a na szerokim ekranie podgląd zamówienia obok listy.",
-  "Kanał sprzedaży z nazwą konta, jednakowo w całej rodzinie MG.",
-  "Pakowanie: telefon, wysyłka, termin i płatność w jednym pasku; pod „Zakończ pakowanie” widać, na co czeka.",
-  "Tryb stanowiska: duży kafel „Teraz pakuj” ze zdjęciem, półką i licznikiem sztuk.",
-  "Nowy PIN do karty pracownika ma 6 cyfr; wcześniejszy krótszy PIN dalej loguje.",
-  "Szybszy start i równe słupki na wykresie „Ostatnie 7 dni”."
+  "Pulpit: skróty do pracy (MG Allegro, Zamówienia, Pakowanie), liczniki dnia z ikonami i tabela modułów z przyciskiem „Wymagają uwagi”.",
+  "MG Allegro: stan i najważniejsze liczby w czytelnej siatce, błędy i kolejka obok siebie."
  ]
 }
