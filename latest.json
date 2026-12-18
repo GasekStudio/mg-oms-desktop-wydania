@@ -1,7 +1,8 @@
 {
- "wersja": "0.9.14",
+ "wersja": "0.9.15",
  "data": "2026-12-18",
  "zmiany": [
+  "Pakowanie: lista „Spakowane dziś” zawsze od najnowszego zamówienia.",
   "Pulpit: skróty do pracy (MG Allegro, Zamówienia, Pakowanie), liczniki dnia z ikonami i tabela modułów z przyciskiem „Wymagają uwagi”.",
   "MG Allegro: stan i najważniejsze liczby w czytelnej siatce, błędy i kolejka obok siebie."
  ]
