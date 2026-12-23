@@ -1,9 +1,11 @@
 {
- "wersja": "0.9.15",
- "data": "2026-12-18",
+ "wersja": "0.9.16",
+ "data": "2026-12-23",
  "zmiany": [
-  "Pakowanie: lista „Spakowane dziś” zawsze od najnowszego zamówienia.",
-  "Pulpit: skróty do pracy (MG Allegro, Zamówienia, Pakowanie), liczniki dnia z ikonami i tabela modułów z przyciskiem „Wymagają uwagi”.",
-  "MG Allegro: stan i najważniejsze liczby w czytelnej siatce, błędy i kolejka obok siebie."
+  "Etykiety: nowy ekran, w którym wybierasz spakowane zamówienie (z listy albo skanem) i drukujesz jego gotową etykietę.",
+  "Panel kierownika w nowym wyglądzie: skróty do Zamówień i Pakowania, czytelniejsze bloki z liczbami.",
+  "Pasek boczny i pas z nazwą sklepu: ciemniejsze tło, wyraźniejsza wybrana pozycja, porządek w zwiniętym menu.",
+  "Pulpit: moduł bez zadań pokazuje „Brak aktywnych zadań”.",
+  "Poprawki bezpieczeństwa, zalecana aktualizacja."
  ]
 }
