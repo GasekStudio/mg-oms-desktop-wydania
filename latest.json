@@ -1,7 +1,10 @@
 {
- "wersja": "0.9.16",
+ "wersja": "0.9.17",
  "data": "2026-12-23",
  "zmiany": [
+  "Nowy ekran „Magazyn”: stan i lokalizacja produktów z MG Magazyn, wyszukiwanie i skaner",
+  "Zmiana stanu albo lokalizacji z podglądem i cofnięciem",
+  "Panel e-commerce w nowym wyglądzie",
   "Etykiety: nowy ekran, w którym wybierasz spakowane zamówienie (z listy albo skanem) i drukujesz jego gotową etykietę.",
   "Panel kierownika w nowym wyglądzie: skróty do Zamówień i Pakowania, czytelniejsze bloki z liczbami.",
   "Pasek boczny i pas z nazwą sklepu: ciemniejsze tło, wyraźniejsza wybrana pozycja, porządek w zwiniętym menu.",
