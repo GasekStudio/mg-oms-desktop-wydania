@@ -1,7 +1,10 @@
 {
- "wersja": "0.9.17",
+ "wersja": "0.9.18",
  "data": "2026-12-23",
  "zmiany": [
+  "Magazyn: filtry z liczbą produktów w całym sklepie (brak w magazynie, niski stan, bez lokalizacji) i sortowanie po nazwie i stanie",
+  "Magazyn: czytelniejsza i gęstsza lista, plakietka przy zestawach, puste kolumny ukryte",
+  "MG Allegro: odnośnik „Panel” w jednej linii",
   "Nowy ekran „Magazyn”: stan i lokalizacja produktów z MG Magazyn, wyszukiwanie i skaner",
   "Zmiana stanu albo lokalizacji z podglądem i cofnięciem",
   "Panel e-commerce w nowym wyglądzie",
