@@ -1,17 +1,8 @@
 {
- "wersja": "0.9.18",
- "data": "2026-12-23",
+ "wersja": "0.9.19",
+ "data": "2026-12-24",
  "zmiany": [
-  "Magazyn: filtry z liczbą produktów w całym sklepie (brak w magazynie, niski stan, bez lokalizacji) i sortowanie po nazwie i stanie",
-  "Magazyn: czytelniejsza i gęstsza lista, plakietka przy zestawach, puste kolumny ukryte",
-  "MG Allegro: odnośnik „Panel” w jednej linii",
-  "Nowy ekran „Magazyn”: stan i lokalizacja produktów z MG Magazyn, wyszukiwanie i skaner",
-  "Zmiana stanu albo lokalizacji z podglądem i cofnięciem",
-  "Panel e-commerce w nowym wyglądzie",
-  "Etykiety: nowy ekran, w którym wybierasz spakowane zamówienie (z listy albo skanem) i drukujesz jego gotową etykietę.",
-  "Panel kierownika w nowym wyglądzie: skróty do Zamówień i Pakowania, czytelniejsze bloki z liczbami.",
-  "Pasek boczny i pas z nazwą sklepu: ciemniejsze tło, wyraźniejsza wybrana pozycja, porządek w zwiniętym menu.",
-  "Pulpit: moduł bez zadań pokazuje „Brak aktywnych zadań”.",
-  "Poprawki bezpieczeństwa, zalecana aktualizacja."
+  "Magazyn: gdy filtry nie mogą się wczytać, widać przyczynę i przycisk „Spróbuj ponownie”",
+  "Magazyn: strzałki przy sortowanych kolumnach i mniejsza czcionka listy"
  ]
 }
