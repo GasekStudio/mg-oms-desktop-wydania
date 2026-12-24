@@ -1,7 +1,11 @@
 {
- "wersja": "0.9.19",
+ "wersja": "0.9.20",
  "data": "2026-12-24",
  "zmiany": [
+  "Nowy ekran „Przyjęcie dostawy”: dostawy w drodze z MG Magazyn przyjmujesz w całości, z podglądem i cofnięciem",
+  "Zamówienia i Moje wyniki w nowym wyglądzie",
+  "Szybsze filtry Magazynu",
+  "Jaśniejszy komunikat, gdy serwer sklepu odpowiada stroną zamiast danych",
   "Magazyn: gdy filtry nie mogą się wczytać, widać przyczynę i przycisk „Spróbuj ponownie”",
   "Magazyn: strzałki przy sortowanych kolumnach i mniejsza czcionka listy"
  ]
