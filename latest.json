@@ -1,12 +1,10 @@
 {
- "wersja": "0.9.20",
- "data": "2026-12-24",
+ "wersja": "0.9.21",
+ "data": "2026-12-26",
  "zmiany": [
-  "Nowy ekran „Przyjęcie dostawy”: dostawy w drodze z MG Magazyn przyjmujesz w całości, z podglądem i cofnięciem",
-  "Zamówienia i Moje wyniki w nowym wyglądzie",
-  "Szybsze filtry Magazynu",
-  "Jaśniejszy komunikat, gdy serwer sklepu odpowiada stroną zamiast danych",
-  "Magazyn: gdy filtry nie mogą się wczytać, widać przyczynę i przycisk „Spróbuj ponownie”",
-  "Magazyn: strzałki przy sortowanych kolumnach i mniejsza czcionka listy"
+  "Zmiana PIN-u karty: nowe pole na hasło do aplikacji. Wpisujesz je, gdy sklep o nie poprosi.",
+  "Magazyn i Przyjęcie dostawy: gdy zmiany nie da się cofnąć, widać powód, a cofnięcie można ponowić.",
+  "Gdy sklep kończy jeszcze poprzedni krok, aplikacja chwilę czeka i sama ponawia, zamiast pokazywać błąd.",
+  "Gdy moduł w sklepie jest za stary, widać „Moduł wymaga aktualizacji”."
  ]
 }
