@@ -1,10 +1,7 @@
 {
- "wersja": "0.9.21",
- "data": "2026-12-26",
+ "wersja": "0.9.23",
+ "data": "2026-12-28",
  "zmiany": [
-  "Zmiana PIN-u karty: nowe pole na hasło do aplikacji. Wpisujesz je, gdy sklep o nie poprosi.",
-  "Magazyn i Przyjęcie dostawy: gdy zmiany nie da się cofnąć, widać powód, a cofnięcie można ponowić.",
-  "Gdy sklep kończy jeszcze poprzedni krok, aplikacja chwilę czeka i sama ponawia, zamiast pokazywać błąd.",
-  "Gdy moduł w sklepie jest za stary, widać „Moduł wymaga aktualizacji”."
+  "Poprawki bezpieczeństwa, zalecana aktualizacja."
  ]
 }
